@@ -13,7 +13,7 @@ A Retrieval-Augmented Generation (RAG) system for Bengali PDF documents using Fa
 1. Clone the repository:
 ```bash
 git clone https://github.com/Arpon13/BanglaBuddy.git
-cd 10ms
+cd BanglaBuddy
 ```
 
 2. Create `.env` file:
