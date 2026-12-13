@@ -12,7 +12,7 @@ A Retrieval-Augmented Generation (RAG) system for Bengali PDF documents using Fa
 ### Quick Start
 1. Clone the repository:
 ```bash
-git clone https://github.com/PromitSarker/10ms.git
+git clone https://github.com/Arpon13/BanglaBuddy.git
 cd 10ms
 ```
 
